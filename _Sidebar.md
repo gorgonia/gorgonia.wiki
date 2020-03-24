@@ -1,1 +1,0 @@
-* [Gorgonia's website](https://gorgonia.org)
