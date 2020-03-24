@@ -1,1 +1,1 @@
-![](https://gorgonia.org/images/logo/gorgonia.svg)
+![](https://gorgonia.org/images/logo/Logo_horizontal_small.png)
